@@ -7,11 +7,12 @@ return [
      * Lists the translation styles in the order they are applied to each dictionary.
      * Later styles override matching keys from earlier styles. If `default` is
      * omitted, Publisher adds it at the beginning.
+     *
+     * Available from the `box`: `default`, `inline`, `informal`
      */
 
     'styles' => [
         'default',
-        'inline',
     ],
 
     /*
