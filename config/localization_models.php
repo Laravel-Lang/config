@@ -34,7 +34,8 @@ return [
 
     /*
      * Directory for generated IDE helper files. Running `lang:models-helper`
-     * without a model argument removes this directory before regenerating the files.
+     * without a model argument removes only existing _ide_helper_models_*.php
+     * files directly in this directory. Full regeneration requires a real directory.
      */
 
     'helpers' => env('VENDOR_PATH', base_path('vendor/_laravel_lang')),
