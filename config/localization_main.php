@@ -36,6 +36,7 @@ return [
 
     'skip' => [
         // '*/http-statuses.php',
+        // '*/de/http-statuses.php',
         // '*some/package/*',
     ],
 
