@@ -16,6 +16,13 @@ return [
     ],
 
     /*
+     * Keeps the attributes section in published validation.php files flat, so
+     * keys such as `meta_data.hq` and `meta_data.hq.city` can both have labels.
+     */
+
+    'dotted_validation_attributes' => false,
+
+    /*
      * Maps canonical locale codes to aliases used by your application.
      * Published translations use the canonical codes.
      *
