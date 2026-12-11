@@ -24,6 +24,13 @@ return [
     'filter' => (bool) env('LOCALIZATION_FILTER_ENABLED', true),
 
     /*
+     * Translate changed text into the other installed locales when saving a model.
+     * Configure Laravel AI before enabling automatic translation.
+     */
+
+    'auto_translate' => (bool) env('LOCALIZATION_AUTO_TRANSLATE', false),
+
+    /*
      * Directories scanned for Eloquent models by `make:model-translation`
      * and `lang:models-helper`. Add paths for models outside `app/Models`.
      */

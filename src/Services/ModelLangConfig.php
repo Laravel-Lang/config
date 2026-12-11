@@ -18,5 +18,7 @@ readonly class ModelLangConfig
         public array $directories,
         #[Config('localization_models.helpers')]
         public string $helpers,
+        #[Config('localization_models.auto_translate')]
+        public bool $autoTranslate = false,
     ) {}
 }
